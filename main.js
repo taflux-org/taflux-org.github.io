@@ -184,7 +184,7 @@
 		// ---------- Release ----------
 		// Ab dem Release-Tag wird aus der Ankündigung ein Link. Danach nur noch REPO anpassen.
 		var RELEASE = new Date('2026-11-30T00:00:00+01:00');
-		var REPO = 'https://github.com/taflux-org';
+		var REPO = 'https://github.com/taflux-org/taflux';
 
 		if (new Date() >= RELEASE) {
 			var badge = document.querySelector('[data-release-badge]');
