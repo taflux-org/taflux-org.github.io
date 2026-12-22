@@ -50,13 +50,12 @@
 </header>
 
 <main id="inhalt" class="wrap">
-	<!-- Kopf -->
 	<section class="hero" aria-labelledby="titel">
 		<dl class="facts">
-			<div><dt>Projekt</dt><dd>Open Source</dd></div>
 			<div><dt>Lizenz</dt><dd>Apache&nbsp;2.0</dd></div>
 			<div><dt>Veröffentlichung</dt><dd data-release-fact>30.&nbsp;November&nbsp;2026</dd></div>
 			<div><dt>Oberfläche</dt><dd>Deutsch, Französisch, Italienisch, Englisch</dd></div>
+			<div><dt>Tech Stack</dt><dd>TypeScript, React, PostgreSQL (pg_search, pg_vector), Git, Rust</dd></div>
 		</dl>
 
 		<div class="hero-text">
@@ -140,15 +139,15 @@
 			<p class="prose">Dieselbe Frage, zweimal an die KI gestellt.</p>
 			<div class="compare">
 				<div>
-					<h3>Aus dem Archiv</h3>
-					<p>Vierzig Treffer. Keiner weiss, wie alt sie sind – und ob überhaupt noch einer davon gilt.</p>
+					<h3>Bisher</h3>
+					<p>Vierzig Treffer. Keiner weiss, wie alt die Informationen sind – und ob überhaupt noch irgendetwas davon gilt.</p>
 				</div>
 				<div>
-					<h3>Aus taflux</h3>
+					<h3>Mit taflux</h3>
 					<p>
 						Eine Antwort mit Datum, Verbindlichkeit und einem Verantwortlichen, der dafür einsteht.
-						Darunter steht der Hinweis,
-						dass drei Steinchen bewusst fehlen, weil sie das Haus nicht verlassen dürfen.
+						Falls Informationen bewusst fehlen, weil sie das Haus nicht verlassen dürfen, wird die Anzahl
+						der fehlenden Mosaiksteinchen ausgewiesen.
 					</p>
 				</div>
 			</div>
@@ -161,7 +160,7 @@
 		<ul class="body cells cells-2">
 			<li><h3>Aktualität braucht Entscheidung</h3><p>Wissen veraltet auch dann, wenn niemand daran arbeitet. Deshalb benötigt es Bestätigungen (periodisch und bei Widersprüchen), und neues Wissen legt betroffenes altes zur Prüfung vor. KI stellt fest und schlägt vor – Menschen entscheiden.</p></li>
 			<li><h3>Gültigkeit und Geltung bleiben beim Menschen</h3><p>Ob etwas gilt, bestätigt immer ein Mensch, und jede Bestätigung wird protokolliert. Was gilt – das bereitet die KI vor – aber die Entscheidung bleibt beim Menschen (human in the loop).</p></li>
-			<li><h3>Wissen mit Kanten</h3><p>Wissensbausteine existieren nicht isoliert: Sie sind durch logische Verknüpfungen – wie „Ersetzt durch“ oder „Ausnahme von“ – miteinander vernetzt. Die KI schlägt solche Verknüpfungen vor, die vom Menschen geprüft und freigegeben werden. So wird bei jeder Änderung sichtbar, was sonst alles geprüft werden sollte.</p></li>
+			<li><h3>Wissen mit Verweisen / Kanten</h3><p>Wissensbausteine existieren nicht isoliert: Sie sind durch logische Verknüpfungen – wie „Ersetzt durch“ oder „Ausnahme von“ – miteinander vernetzt. Die KI schlägt solche Verknüpfungen vor, die vom Menschen geprüft und freigegeben werden. So wird bei jeder Änderung sichtbar, was sonst alles geprüft werden sollte.</p></li>
 			<li><h3>Sichtbare Lücken</h3><p>Fehlen vertrauliche, ungeprüfte oder veraltete Daten, macht die Antwort diese Lücke sichtbar, statt sie zu verschweigen oder mit Vermutungen zu füllen.</p></li>
 			<li><h3>Schutz durch Abwesenheit</h3><p>Was ein KI-System nicht sehen darf, existiert in seinem Suchbestand überhaupt nicht. Die in taflux hinterlegten Unternehmens-Policies bestimmen im Vorfeld für jedes System, welche Daten indiziert werden. Da nicht freigegebenes Wissen im Index physisch abwesend ist, sind sensible Daten selbst bei einem Systemeinbruch vor ungewolltem Abfluss geschützt.</p></li>
 			<li><h3>Versionshistorie schafft Nachvollziehbarkeit</h3><p>Bestehende Dokumente bleiben, wo sie sind. taflux ersetzt keine Cloud-Ablage, sondern hält daneben fest, was davon aktuell gilt.</p></li>
@@ -219,7 +218,7 @@
 						<div class="lens-panel" role="tabpanel" id="lens-gueltigkeit" aria-labelledby="tab-gueltigkeit" data-states="sssfcsssssfcsssssfsssfss">
 							<h3>Gültigkeit</h3>
 							<p class="lens-def">Gilt das noch, oder wurde es abgelöst – und wenn ja, wodurch?</p>
-							<p class="lens-story">Im März erscheint das neue Spesenreglement. Die alte Fassung wird nicht gelöscht, sondern blass – und zeigt auf die neue, die sie ersetzt. Wer nach den Spesen fragt, bekommt die neue Fassung. Die alte bleibt nachvollziehbar.</p>
+							<p class="lens-story">Im März erscheint das neue Spesenreglement. Die alte Fassung wird nicht gelöscht, sondern abgelöst – verblasst – und zeigt auf die neue, die sie ersetzt. Wer nach den Spesen fragt, bekommt die neue Fassung. Die Veränderung bleibt nachvollziehbar.</p>
 							<ul class="lens-legend"><li><i class="sw sw-s" aria-hidden="true"></i>gilt<span class="n">18</span></li><li><i class="sw sw-c" aria-hidden="true"></i>neue Fassung, ersetzt eine alte<span class="n">2</span></li><li><i class="sw sw-f" aria-hidden="true"></i>abgelöst<span class="n">4</span></li></ul>
 						</div>
 						<div class="lens-panel" role="tabpanel" id="lens-vertrauensgrad" aria-labelledby="tab-vertrauensgrad" data-states="ccocfccfccococcfcccocoof" data-hidden>
@@ -231,19 +230,19 @@
 						<div class="lens-panel" role="tabpanel" id="lens-verbindlichkeit" aria-labelledby="tab-verbindlichkeit" data-states="smosmmosmsommsomsmosmsoo" data-hidden>
 							<h3>Verbindlichkeit</h3>
 							<p class="lens-def">Ist es eine verbindliche Vorgabe, eine Empfehlung oder eine Information? Danach richten sich Rangfolge und Tonfall der Antwort.</p>
-							<p class="lens-story">Die Obergrenze fürs Hotel ist eine Vorgabe, der Tipp zur günstigen Bahnverbindung eine Empfehlung, die Liste der Partnerhotels eine Information. Die KI antwortet entsprechend: Eine Vorgabe kommt als Regel, nicht als gut gemeinter Rat.</p>
+							<p class="lens-story">Die Preis-Obergrenze für Hotelübernachtungen ist im Spesenreglement eine Vorgabe, der Tipp zur günstigen Bahnverbindung eine Empfehlung, die Liste der Partnerhotels eine Information. Die KI antwortet entsprechend: Eine Vorgabe kommt als Regel, nicht als gut gemeinter Rat.</p>
 							<ul class="lens-legend"><li><i class="sw sw-s" aria-hidden="true"></i>Vorgabe<span class="n">8</span></li><li><i class="sw sw-m" aria-hidden="true"></i>Empfehlung<span class="n">9</span></li><li><i class="sw sw-o" aria-hidden="true"></i>Information<span class="n">7</span></li></ul>
 						</div>
 						<div class="lens-panel" role="tabpanel" id="lens-vertraulichkeit" aria-labelledby="tab-vertraulichkeit" data-states="sssgssgsssgssssgsssgssgs" data-hidden>
 							<h3>Vertraulichkeit</h3>
 							<p class="lens-def">Wer darf das sehen, und welches KI-System darf damit arbeiten? Für jedes System wird ein eigener KI-Suchbestand anhand einer taflux - Richtline aufgebaut.</p>
-							<p class="lens-story">Marco fragt einen Cloud-Assistenten nach den Projektkosten. Die Kalkulationen darf dieser nie sehen – in seinem Suchbestand sind sie gar nicht vorhanden. Die Antwort sagt deshalb dazu, dass sechs Steinchen bewusst fehlen. Für die vollständige Antwort wechselt Marco ins lokale Modell.</p>
+							<p class="lens-story">Marco fragt einen Cloud-Assistenten nach den Projektkosten. Die Kalkulationen darf dieser nie sehen – in seinem Suchbestand sind sie gar nicht vorhanden. Die Antwort sagt deshalb dazu, dass sechs Wissensbausteine bewusst fehlen. Für die vollständige Antwort wechselt Marco ins lokale Modell.</p>
 							<ul class="lens-legend"><li><i class="sw sw-s" aria-hidden="true"></i>für die Cloud-KI sichtbar<span class="n">18</span></li><li><i class="sw sw-g" aria-hidden="true"></i>bleibt im Haus, fehlt<span class="n">6</span></li></ul>
 						</div>
 						<div class="lens-panel" role="tabpanel" id="lens-aufbewahrungszweck" aria-labelledby="tab-aufbewahrungszweck" data-states="fffcffffffsffffffcfffoff" data-hidden>
 							<h3>Aufbewahrungszweck</h3>
 							<p class="lens-def">Warum bleibt etwas erhalten, das nicht mehr gilt? Als Lehre (lessons learned), als Teil der History oder als Referenz.</p>
-							<p class="lens-story">Die vier abgelösten Steinchen aus «Gültigkeit» sind nicht verschwunden. Die gescheiterte Migration von 2021 bleibt als Lehre erhalten, das alte Organigramm als historische Daten, die frühere Norm als Referenz.</p>
+							<p class="lens-story">Die abgelösten Wissensbausteine sind nicht verschwunden: Die gescheiterte Migration von 2021 bleibt als Lehre erhalten, das alte Organigramm als historische Daten, die frühere Norm als Referenz.</p>
 							<ul class="lens-legend"><li><i class="sw sw-f" aria-hidden="true"></i>gilt, braucht keinen Zweck<span class="n">20</span></li><li><i class="sw sw-c" aria-hidden="true"></i>Lehre – lessons learned<span class="n">2</span></li><li><i class="sw sw-s" aria-hidden="true"></i>History<span class="n">1</span></li><li><i class="sw sw-o" aria-hidden="true"></i>Referenz<span class="n">1</span></li></ul>
 						</div>
 						<div class="lens-panel" role="tabpanel" id="lens-autonomiegrad" aria-labelledby="tab-autonomiegrad" data-states="omsoommsomsoomsmomsommos" data-hidden>
@@ -322,7 +321,7 @@
 			</li>
 			<li class="is-release">
 				<span class="when">30. November 2026</span>
-				<p data-release-row>Veröffentlichung als Open Source auf GitHub, unter <a href="https://github.com/taflux-org" rel="noopener">github.com/taflux-org</a>.</p>
+				<p data-release-row>Veröffentlichung auf GitHub, unter <a href="https://github.com/taflux-org/taflux" rel="noopener">github.com/taflux-org/taflux</a>.</p>
 			</li>
 			<li>
 				<span class="when">Danach</span>
