@@ -4,7 +4,7 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>taflux – Wissen, auf das sich Mensch und KI verlassen können</title>
-	<meta name="description" content="taflux ist eine Open-Source-Wissensbasis für Mensch und KI: Jeder Wissensbaustein zeigt, ob er noch gilt, wer dafür einsteht und welches KI-System ihn sehen darf - Human-in-the-Loop. Veröffentlichung am 30.11.2026.">
+	<meta name="description" content="taflux ist eine Open-Source-Wissensbasis für Mensch und KI: Jeder Wissensbaustein zeigt, ob er noch gilt, wer dafür einsteht und welches KI-System ihn sehen darf - Human-in-the-Loop. Seit 30.11.2026 auf GitHub.">
 	<meta name="color-scheme" content="light dark">
 	<meta name="theme-color" content="#f1eee8" media="(prefers-color-scheme: light)">
 	<meta name="theme-color" content="#1f2123" media="(prefers-color-scheme: dark)">
@@ -23,6 +23,52 @@
 	<link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 	<script src="main.js"></script>
 	<link rel="stylesheet" href="style.css">
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@graph": [
+			{
+				"@type": "Person",
+				"@id": "https://taflux.ch/#gabriel-welsche",
+				"name": "Gabriel Welsche",
+				"url": "https://github.com/gwe-ch",
+				"jobTitle": "Software Engineer",
+				"address": {
+					"@type": "PostalAddress",
+					"addressLocality": "Wila",
+					"addressRegion": "ZH",
+					"addressCountry": "CH"
+				},
+				"sameAs": [
+					"https://github.com/gwe-ch",
+					"https://www.linkedin.com/in/gwelsche/"
+				]
+			},
+			{
+				"@type": "SoftwareApplication",
+				"@id": "https://taflux.ch/#software",
+				"name": "taflux",
+				"url": "https://taflux.ch/",
+				"sameAs": "https://github.com/taflux-org/taflux",
+				"license": "https://opensource.org/license/apache-2-0",
+				"applicationCategory": "BusinessApplication",
+				"operatingSystem": "Linux, macOS",
+				"description": "Open-Source-Wissensbasis für Mensch und KI, mit Markdown in Git und dem Model Context Protocol (MCP).",
+				"author": { "@id": "https://taflux.ch/#gabriel-welsche" }
+			},
+			{
+				"@type": "SoftwareSourceCode",
+				"@id": "https://taflux.ch/#source",
+				"name": "taflux",
+				"codeRepository": "https://github.com/taflux-org/taflux",
+				"programmingLanguage": "TypeScript",
+				"license": "https://opensource.org/license/apache-2-0",
+				"author": { "@id": "https://taflux.ch/#gabriel-welsche" },
+				"targetProduct": { "@id": "https://taflux.ch/#software" }
+			}
+		]
+	}
+	</script>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt</a>
@@ -36,10 +82,10 @@
 		</svg>
 		<span>taflux</span>
 	</a>
-	<p class="badge" data-release-badge>
+	<a class="badge" href="https://github.com/taflux-org/taflux" rel="noopener">
 		<span class="badge-tile" aria-hidden="true"></span>
-		<span data-release-text>Veröffentlichung am 30.&nbsp;November&nbsp;2026</span>
-	</p>
+		<span>Jetzt auf GitHub</span>
+	</a>
 	<nav class="lang" aria-label="Sprache wählen">
 		<a href="./" hreflang="de" lang="de" data-lang="de" aria-current="page" aria-label="Deutsch">DE</a>
 		<a href="index_en.html" hreflang="en" lang="en" data-lang="en" aria-label="English">EN</a>
@@ -53,7 +99,7 @@
 	<section class="hero" aria-labelledby="titel">
 		<dl class="facts">
 			<div><dt>Lizenz</dt><dd>Apache&nbsp;2.0</dd></div>
-			<div><dt>Veröffentlichung</dt><dd data-release-fact>30.&nbsp;November&nbsp;2026</dd></div>
+			<div><dt>Veröffentlichung</dt><dd>seit 30.&nbsp;November&nbsp;2026</dd></div>
 			<div><dt>Oberfläche</dt><dd>Deutsch, Französisch, Italienisch, Englisch</dd></div>
 			<div><dt>Tech Stack</dt><dd>TypeScript, React, PostgreSQL (pg_search, pg_vector), Git, Rust</dd></div>
 		</dl>
@@ -65,10 +111,7 @@
 				dafür einsteht. Die KI hilft – das letzte Wort haben aber immer noch wir.
 			</p>
 			<p class="actions">
-				<a class="btn btn-locked" data-release-cta aria-disabled="true">
-					taflux auf GitHub
-					<span class="btn-flag" data-release-flag>ab 30.11.2026</span>
-				</a>
+				<a class="btn" href="https://github.com/taflux-org/taflux" rel="noopener">taflux auf GitHub</a>
 				<a class="btn btn-quiet" href="#mitmachen">Mitmachen</a>
 			</p>
 		</div>
@@ -321,7 +364,7 @@
 			</li>
 			<li class="is-release">
 				<span class="when">30. November 2026</span>
-				<p data-release-row>Veröffentlichung auf GitHub, unter <a href="https://github.com/taflux-org/taflux" rel="noopener">github.com/taflux-org/taflux</a>.</p>
+				<p>Veröffentlicht als Open Source auf GitHub: <a href="https://github.com/taflux-org/taflux" rel="noopener">github.com/taflux-org/taflux</a>.</p>
 			</li>
 			<li>
 				<span class="when">Danach</span>

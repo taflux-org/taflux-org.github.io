@@ -1,4 +1,4 @@
-// taflux – Landingpage: Sprache, Hell/Dunkel, sechs Dimensionen, E-Mail-Link und Release-Hinweis.
+// taflux – Landingpage: Sprache, Hell/Dunkel, sechs Dimensionen und E-Mail-Link.
 //
 // Wird synchron im <head> geladen (ohne defer): Sprache und Theme werden festgelegt, bevor
 // etwas gezeichnet wird. Alles, was das fertige DOM braucht, läuft erst nach DOMContentLoaded.
@@ -64,21 +64,6 @@
 			return;
 		}
 	}
-
-	// ---------- Texte, die das Skript selbst schreibt ----------
-	var TEXT = {
-		de: {
-			now: 'Jetzt auf GitHub',
-			since: 'seit 30. November 2026',
-			released: 'Veröffentlicht als Open Source auf GitHub: '
-		},
-		en: {
-			now: 'Now on GitHub',
-			since: 'since 30 November 2026',
-			released: 'Released as open source on GitHub: '
-		}
-	};
-	var t = TEXT[current] || TEXT.de;
 
 	function init() {
 		// ---------- Sprachwahl: die bewusste Wahl merken ----------
@@ -179,45 +164,6 @@
 				a.addEventListener('touchstart', arm, { passive: true });
 				a.addEventListener('focus', arm);
 			});
-		}
-
-		// ---------- Release ----------
-		// Ab dem Release-Tag wird aus der Ankündigung ein Link. Danach nur noch REPO anpassen.
-		var RELEASE = new Date('2026-11-30T00:00:00+01:00');
-		var REPO = 'https://github.com/taflux-org/taflux';
-
-		if (new Date() >= RELEASE) {
-			var badge = document.querySelector('[data-release-badge]');
-			if (badge) {
-				var link = document.createElement('a');
-				link.className = badge.className;
-				link.href = REPO;
-				link.rel = 'noopener';
-				link.innerHTML = badge.innerHTML;
-				badge.replaceWith(link);
-				link.querySelector('[data-release-text]').textContent = t.now;
-			}
-			var cta = document.querySelector('[data-release-cta]');
-			if (cta) {
-				cta.href = REPO;
-				cta.rel = 'noopener';
-				cta.removeAttribute('aria-disabled');
-				cta.classList.remove('btn-locked');
-				var flag = cta.querySelector('[data-release-flag]');
-				if (flag) flag.remove();
-			}
-			var fact = document.querySelector('[data-release-fact]');
-			if (fact) fact.textContent = t.since;
-			var row = document.querySelector('[data-release-row]');
-			if (row) {
-				var repoLink = document.createElement('a');
-				repoLink.href = REPO;
-				repoLink.rel = 'noopener';
-				repoLink.textContent = REPO.replace('https://', '');
-				row.textContent = t.released;
-				row.appendChild(repoLink);
-				row.appendChild(document.createTextNode('.'));
-			}
 		}
 	}
 
