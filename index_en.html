@@ -23,6 +23,52 @@
 	<link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 	<script src="main.js"></script>
 	<link rel="stylesheet" href="style.css">
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@graph": [
+			{
+				"@type": "Person",
+				"@id": "https://taflux.ch/#gabriel-welsche",
+				"name": "Gabriel Welsche",
+				"url": "https://github.com/gwe-ch",
+				"jobTitle": "Software Engineer",
+				"address": {
+					"@type": "PostalAddress",
+					"addressLocality": "Wila",
+					"addressRegion": "ZH",
+					"addressCountry": "CH"
+				},
+				"sameAs": [
+					"https://github.com/gwe-ch",
+					"https://www.linkedin.com/in/gwelsche/"
+				]
+			},
+			{
+				"@type": "SoftwareApplication",
+				"@id": "https://taflux.ch/#software",
+				"name": "taflux",
+				"url": "https://taflux.ch/",
+				"sameAs": "https://github.com/taflux-org/taflux",
+				"license": "https://opensource.org/license/apache-2-0",
+				"applicationCategory": "BusinessApplication",
+				"operatingSystem": "Linux, macOS",
+				"description": "Open-source knowledge base for people and AI, using Markdown in Git and the Model Context Protocol (MCP).",
+				"author": { "@id": "https://taflux.ch/#gabriel-welsche" }
+			},
+			{
+				"@type": "SoftwareSourceCode",
+				"@id": "https://taflux.ch/#source",
+				"name": "taflux",
+				"codeRepository": "https://github.com/taflux-org/taflux",
+				"programmingLanguage": "TypeScript",
+				"license": "https://opensource.org/license/apache-2-0",
+				"author": { "@id": "https://taflux.ch/#gabriel-welsche" },
+				"targetProduct": { "@id": "https://taflux.ch/#software" }
+			}
+		]
+	}
+	</script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
